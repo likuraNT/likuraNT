@@ -63,7 +63,21 @@ $ echo $STATUS
 > Keep exploring.
 ```
 
-<!-- Snake animation will be added here later. -->
+
+<p align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/likuraNT/likuraNT/output/snake-dark.svg">
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/likuraNT/likuraNT/output/snake-light.svg">
+    <img alt="Contribution snake"
+         src="https://raw.githubusercontent.com/likuraNT/likuraNT/output/snake-dark.svg"
+         width="100%">
+  </picture>
+</p>
+
 
 ---
 
